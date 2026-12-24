@@ -6,7 +6,7 @@ on:
 
 jobs:
   call-automerge:
-    uses: flowlogix/base-pom/.github/workflows/dependabot-automerge.yml@806688099a86b2d437bf4a88f417522f974b2b49 # v160
+    uses: flowlogix/base-pom/.github/workflows/dependabot-automerge.yml@10492bc73b0193b406718777c7d32ae6ecaff13c # v162
     permissions:
       checks: read
       contents: write
